@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp", "ConsoleApp\ConsoleApp.csproj", "{37C782E2-6CE3-4C24-A6C7-C68735CBE197}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleClassLibrary", "SimpleClassLibrary\SimpleClassLibrary.csproj", "{209F5DD3-1FFB-4236-A807-35D95C9A123A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{37C782E2-6CE3-4C24-A6C7-C68735CBE197}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37C782E2-6CE3-4C24-A6C7-C68735CBE197}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37C782E2-6CE3-4C24-A6C7-C68735CBE197}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37C782E2-6CE3-4C24-A6C7-C68735CBE197}.Release|Any CPU.Build.0 = Release|Any CPU
+		{209F5DD3-1FFB-4236-A807-35D95C9A123A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{209F5DD3-1FFB-4236-A807-35D95C9A123A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{209F5DD3-1FFB-4236-A807-35D95C9A123A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{209F5DD3-1FFB-4236-A807-35D95C9A123A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
